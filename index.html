@@ -4,13 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Andreas Lasses — Under construction</title>
-  <meta name="description" content="Andreas Lasses — software development. Site under construction.">
+  <meta name="description" content="Andreas Lasses — C++ software development. Site under construction.">
   <style>
     :root {
       --bg: #0b0e13;
       --fg: #d7dde6;
       --muted: #6b7686;
-      --accent: #4ade80;
+      --accent: #4ec9b0;   /* VS Code Dark+ type teal-green */
+      --keyword: #c586c0;  /* VS Code Dark+ preprocessor */
+      --string: #ce9178;   /* VS Code Dark+ string */
+      --comment: #6a9955;  /* VS Code Dark+ comment green */
       --line: #1c222c;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -45,11 +48,13 @@
     }
     .bar span { width: 10px; height: 10px; border-radius: 50%; background: #2a313d; }
     .body { padding: 2rem 1.75rem 2.25rem; }
+    .bar .file { width: auto; height: auto; background: none; border-radius: 0; margin-left: 10px; color: var(--muted); font-size: 0.75rem; line-height: 10px; }
     .prompt { color: var(--muted); font-size: 0.85rem; margin-bottom: 1.25rem; }
-    .prompt b { color: var(--accent); font-weight: normal; }
+    .prompt b { color: var(--keyword); font-weight: normal; }
+    .prompt i { color: var(--string); font-style: normal; }
     h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); font-weight: 600; letter-spacing: -0.02em; }
     p { color: var(--muted); margin-top: 0.75rem; line-height: 1.6; }
-    .status { margin-top: 1.75rem; color: var(--accent); }
+    .status { margin-top: 1.75rem; color: var(--comment); }
     .cursor {
       display: inline-block;
       width: 0.6em; height: 1.1em;
@@ -64,12 +69,12 @@
 </head>
 <body>
   <main>
-    <div class="bar" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="bar" aria-hidden="true"><span></span><span></span><span></span><span class="file">main.cpp</span></div>
     <div class="body">
-      <div class="prompt"><b>~</b> $ whoami</div>
+      <div class="prompt"><b>#include</b> <i>&lt;andreas_lasses.h&gt;</i></div>
       <h1>Andreas Lasses</h1>
-      <p>Software development.</p>
-      <div class="status">// site under construction<span class="cursor" aria-hidden="true"></span></div>
+      <p>C++ software development.</p>
+      <div class="status">// TODO: site under construction<span class="cursor" aria-hidden="true"></span></div>
     </div>
   </main>
 </body>
