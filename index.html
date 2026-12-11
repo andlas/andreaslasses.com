@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andreas Lasses — Under construction</title>
+  <meta name="description" content="Andreas Lasses — software development. Site under construction.">
+  <style>
+    :root {
+      --bg: #0b0e13;
+      --fg: #d7dde6;
+      --muted: #6b7686;
+      --accent: #4ade80;
+      --line: #1c222c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background-image:
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 40px 40px;
+      background-position: center;
+    }
+    main {
+      max-width: 560px;
+      width: 100%;
+      background: rgba(11, 14, 19, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .bar {
+      display: flex;
+      gap: 6px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .bar span { width: 10px; height: 10px; border-radius: 50%; background: #2a313d; }
+    .body { padding: 2rem 1.75rem 2.25rem; }
+    .prompt { color: var(--muted); font-size: 0.85rem; margin-bottom: 1.25rem; }
+    .prompt b { color: var(--accent); font-weight: normal; }
+    h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); font-weight: 600; letter-spacing: -0.02em; }
+    p { color: var(--muted); margin-top: 0.75rem; line-height: 1.6; }
+    .status { margin-top: 1.75rem; color: var(--accent); }
+    .cursor {
+      display: inline-block;
+      width: 0.6em; height: 1.1em;
+      background: var(--accent);
+      vertical-align: text-bottom;
+      margin-left: 2px;
+      animation: blink 1s steps(1) infinite;
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="bar" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="body">
+      <div class="prompt"><b>~</b> $ whoami</div>
+      <h1>Andreas Lasses</h1>
+      <p>Software development.</p>
+      <div class="status">// site under construction<span class="cursor" aria-hidden="true"></span></div>
+    </div>
+  </main>
+</body>
+</html>
